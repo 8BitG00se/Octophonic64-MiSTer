@@ -2,6 +2,10 @@
 
 A C64 core with eight SID chips, a sample chip and a 256 colour graphics chip, plus easy programs to make your own music, pictures and demos.
 
+![The blue KERNAL screen](pictures/kernal.png)
+
+The KERNAL on my own MiSTer. It is not in the download, because it is built on the C64's own ROM. The download starts with this screen:
+
 ![The start screen](pictures/start.png)
 
 > **First release. Let me know if it works.**
