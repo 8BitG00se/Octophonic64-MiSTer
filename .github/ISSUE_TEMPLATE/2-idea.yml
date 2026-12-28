@@ -13,3 +13,10 @@ body:
     id: why
     attributes:
       label: What would it let you do?
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: House rules
+      options:
+        - label: My message is clean and friendly, and follows the [house rules](https://github.com/8BitG00se/Octophonic64-MiSTer/blob/main/CODE_OF_CONDUCT.md).
+          required: true

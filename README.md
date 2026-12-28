@@ -83,6 +83,8 @@ Suggested so far:
 
 These two lists are what I work from to fix and improve the core.
 
+Please keep it clean and friendly: no bad language, and follow the [house rules](CODE_OF_CONDUCT.md).
+
 ## Thank you
 
 This core is built on the MiSTer C64 core, which is based on FPGA64 by Peter Wendrich, with later work by Sorgelig (Alexey Melnikov) and many more people. All names and licences are in `CREDITS.txt`.
