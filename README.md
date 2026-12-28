@@ -99,7 +99,7 @@ This is what the core is made and tested on. If yours behaves differently, compa
 | MiSTer Linux | 260912 |
 | `MiSTer.ini` | None. Everything is on the MiSTer's default settings. |
 | Core options | As the installer sets them: PAL, original aspect ratio, normal scale, no scandoubler effect, eight SIDs, all 8580 |
-| Outputs | HDMI to a TV, and analogue video to a CRT |
+| Outputs | HDMI to a TV, and VGA to a CRT through a VGA to 5 BNC cable |
 | Controls | Keyrah V3, 8BitDo Arcade Stick, Xbox controller |
 
 **Screens**
