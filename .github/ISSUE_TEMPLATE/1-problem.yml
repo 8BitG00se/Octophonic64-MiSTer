@@ -1,0 +1,54 @@
+name: Report a problem
+description: Something does not work, looks wrong or sounds wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you see or hear? A photo helps a lot. You can drag it in here.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Installing
+        - START HERE (the menu)
+        - OCTOPLAY (tunes)
+        - A demo
+        - A C64 game or BASIC
+        - PAINT
+        - SMD WEAVER
+        - OCTOJAM
+        - OCTOCODE
+        - DEMO MAKER
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Which tune, demo or game?
+      description: Only the name. Please do not attach games or ROM files.
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen every time?
+      options:
+        - "Yes"
+        - Sometimes
+        - It happened once
+        - I have not tried again
+  - type: input
+    id: setup
+    attributes:
+      label: Your MiSTer
+      description: HDMI or CRT, SDRAM size, keyboard or controller. Say what you know.
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: The date in the name of the zip
+      placeholder: "261227"

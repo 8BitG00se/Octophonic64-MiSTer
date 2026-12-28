@@ -31,6 +31,22 @@ To come back to the start screen from a demo, a game or a program, hold START on
 
 The guide with pictures is `HOW TO USE IT.html` in the first zip.
 
+## Is it all FPGA?
+
+**Yes. The core is all FPGA. It is not a hybrid core.** The C64, the graphics chip, the eight SIDs and the sample chip all run in the FPGA. The MiSTer's ARM processor does not draw the graphics, make the sound or run the C64's programs.
+
+There is also a small helper, a Python script that runs in the background on the MiSTer's Linux side. It is there because a C64 program cannot look through the folders on your SD card or work with PNG files by itself. The helper:
+
+- lists your tunes, demos and games, and starts the one you choose
+- gets new tunes ready for OCTOPLAY, once, before they play
+- opens and saves your pictures, jams and code, and puts together the demos you make in DEMO MAKER
+- joins your own C64 ROM files into the one file the core loads
+- takes you back to the start screen when you hold START or RUN STOP
+
+While a demo or a game runs, it only waits: for a request, for that held button, or for new files on the card.
+
+If you don't want it, take the Octophonic 64 lines out of `linux/user-startup.sh` and restart. You can then load the core from the **Computer** menu and open files with F12, as with other cores. START HERE, the OCTOPLAY lists, and saving in PAINT, OCTOJAM and DEMO MAKER need the helper. (I have not tested running without it yet.)
+
 ## C64 games need your own C64 ROM
 
 The programs, tunes and demos work straight away. C64 games, BASIC, and saving in SMD WEAVER and OCTOCODE need the C64's own ROM files, which are not in this download. Put yours in `games/C64/ROMS` on the SD card, once. The note in that folder says which files.
@@ -42,6 +58,30 @@ The programs, tunes and demos work straight away. C64 games, BASIC, and saving i
 | ![DISTOPIA](pictures/distopia.png) DISTOPIA | ![THE DEEP](pictures/the-deep.png) THE DEEP |
 | ![EVERYTHING AT ONCE](pictures/everything-at-once.png) EVERYTHING AT ONCE | ![OCTOPLAY](pictures/octoplay.png) OCTOPLAY |
 | ![PAINT](pictures/paint.png) PAINT | |
+
+## Issues
+
+Something doesn't work, looks wrong or sounds wrong? **[Report a problem](../../issues/new?template=1-problem.yml)**. One problem per report, please.
+
+[See all reported problems](../../issues?q=is%3Aissue+label%3Abug)
+
+Known so far:
+
+- I have only tested it on my own MiSTer.
+- A new tune you add can take about a minute to get ready the first time. After that it starts straight away.
+- Some disk games may not start with quick loading. If one doesn't, press F7 on the game in the list: it loads slower, as a real C64 does.
+
+## Suggestions
+
+Want something new, or something made better? **[Suggest an idea](../../issues/new?template=2-idea.yml)**. If your idea is already there, give it a thumbs up.
+
+[See all suggestions](../../issues?q=is%3Aissue+label%3Aenhancement)
+
+Suggested so far:
+
+- An option for the usual multi-SID addresses ($D440, $DE00, $DF00 and so on), so that multi-SID tunes from HVSC play without the helper ([issue 1](../../issues/1))
+
+These two lists are what I work from to fix and improve the core.
 
 ## Thank you
 
