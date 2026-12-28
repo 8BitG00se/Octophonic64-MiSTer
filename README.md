@@ -107,7 +107,7 @@ This is what the core is made and tested on. If yours behaves differently, compa
 | | |
 |---|---|
 | Flat screen | Panasonic TH-65LFE8, 65 inch, 1080p at 60 Hz |
-| CRT | JVC |
+| CRT | JVC TM-H150CG, 14 inch, shadow mask |
 
 The core runs at the C64's PAL speed, about 50 pictures a second. On a 60 Hz screen you may see a slight judder when things scroll.
 
