@@ -77,6 +77,8 @@ Want something new, or something made better? **[Suggest an idea](../../issues/n
 
 [See all suggestions](../../issues?q=is%3Aissue+label%3Aenhancement)
 
+**Requests for programs and demos are welcome.** Many of them can be made without touching the core. Some requests need a change to the core itself, and that can be a lot of work. The core is also almost full: it uses 93% of the FPGA's logic and 89% of its memory blocks. So something new may only fit if something else gets smaller or comes out, and some ideas may not be possible.
+
 Suggested so far:
 
 - An option for the usual multi-SID addresses ($D440, $DE00, $DF00 and so on), so that multi-SID tunes from HVSC play without the helper ([issue 1](../../issues/1))
@@ -84,6 +86,43 @@ Suggested so far:
 These two lists are what I work from to fix and improve the core.
 
 Please keep it clean and friendly: no bad language, and follow the [house rules](CODE_OF_CONDUCT.md).
+
+## My setup
+
+This is what the core is made and tested on. If yours behaves differently, compare it with this and tell me what is different in your report.
+
+**MiSTer**
+
+| | |
+|---|---|
+| Board | MiSTer Multisystem (DE10-Nano) with 128 MB SDRAM |
+| MiSTer Linux | 260912 |
+| `MiSTer.ini` | None. Everything is on the MiSTer's default settings. |
+| Core options | As the installer sets them: PAL, original aspect ratio, normal scale, no scandoubler effect, eight SIDs, all 8580 |
+| Outputs | HDMI to a TV, and analogue video to a CRT |
+| Controls | Keyrah V3, 8BitDo Arcade Stick, Xbox controller |
+
+**Screens**
+
+| | |
+|---|---|
+| Flat screen | Panasonic TH-65LFE8, 65 inch, 1080p at 60 Hz |
+| CRT | JVC |
+
+The core runs at the C64's PAL speed, about 50 pictures a second. On a 60 Hz screen you may see a slight judder when things scroll.
+
+**PC (for making the core, the programs and the demos)**
+
+| | |
+|---|---|
+| Processor | Intel Core i7-8700K |
+| Motherboard | Gigabyte Z370 AORUS Gaming 7 |
+| Memory | 32 GB DDR4 |
+| Graphics | NVIDIA GeForce RTX 5070 Ti |
+| Drives | 1 TB and 500 GB SSD |
+| System | Windows 11 Pro |
+| Video capture | Elgato 4K S |
+| Core built with | Quartus Prime Lite 17.0.2 |
 
 ## Thank you
 
