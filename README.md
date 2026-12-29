@@ -19,7 +19,7 @@ Get these from [Releases](../../releases/latest):
 |---|---|
 | `Octophonic64-261227.zip` | The core, the programs, four tunes and the instructions. **Start here.** |
 | `Octophonic64-demos-261227.zip` | Nine demos: two you can fly or steer, and seven maths demos |
-| `Octophonic64-JUMP-PACK-261229.zip` | JUMP PACK, a playable demo: one cave, one player |
+| `Octophonic64-JUMP-PACK-JACK-261229.zip` | JUMP PACK JACK, a playable first level demo |
 | `Octophonic64-core-source-261227.zip` | The source code of the core. You don't need it to play. |
 
 ## Put it on your MiSTer
@@ -30,17 +30,17 @@ You need a MiSTer with an SDRAM board, and a keyboard or a controller.
 2. On the MiSTer press F12, choose **Scripts**, then **Octophonic_64_install**. You do this once.
 3. In the MiSTer menu choose **Octophonic 64**, then **0 - START HERE**.
 
-For the demos and JUMP PACK, copy their zips to the card the same way. You find them under **DEMOS** on the start screen.
+For the demos and JUMP PACK JACK, copy their zips to the card the same way. You find them under **DEMOS** on the start screen.
 
 To come back to the start screen from a demo, a game or a program, hold START on the controller, or RUN STOP (the Esc key), for two seconds. In a tune, RUN STOP goes back to the list of tunes.
 
 The guide with pictures is `HOW TO USE IT.html` in the first zip.
 
-## JUMP PACK, a playable demo
+## JUMP PACK JACK, a playable first level demo
 
-![JUMP PACK](pictures/jump-pack.png)
+![JUMP PACK JACK](pictures/jump-pack.png)
 
-Find the ore gun, dig out the ore, build a tractor dish at your rocket and pull down the ore you can't reach. The stalactites keep growing while you play. How to play is in the read me file in its zip.
+This is not a full game yet, only the first level. You are Jack. Find the ore gun, dig out the ore, build a tractor dish at your rocket and pull down the ore you can't reach. The stalactites keep growing while you play. How to play is in the read me file in its zip.
 
 ## Is it all FPGA?
 
