@@ -40,6 +40,8 @@ The guide with pictures is `HOW TO USE IT.html` in the first zip.
 
 ![JUMP PACK JACK](pictures/jump-pack.png)
 
+[Watch the video on YouTube](https://www.youtube.com/watch?v=YOl0lBtxZ8o) (the computer is playing)
+
 This is not a full game yet, only the first level. You are Jack. Find the ore gun, dig out the ore, build a tractor dish at your rocket and pull down the ore you can't reach. The stalactites keep growing while you play. How to play is in the read me file in its zip.
 
 ## Is it all FPGA?
